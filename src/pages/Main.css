@@ -1,0 +1,8 @@
+#main {
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	gap: 20px;
+	padding: 20px;
+	height: 96vh;
+}
